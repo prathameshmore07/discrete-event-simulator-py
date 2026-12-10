@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macos
+.DS_Store
+
+# office temporary lock files
+~$*.docx
+~$*.pptx
+*.tmp
+
+# local problem statement pdf
+case_study.pdf
